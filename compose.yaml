@@ -1,6 +1,6 @@
 services:
   checker:
-    build: .
+    image: ghcr.io/elirank-code/uptime-monitor:latest
     command: python checker.py
     environment:
       DB_PATH: /data/monitor.db
@@ -11,7 +11,7 @@ services:
     restart: unless-stopped
 
   api:
-    build: .
+    image: ghcr.io/elirank-code/uptime-monitor:latest
     environment:
       DB_PATH: /data/monitor.db
     volumes:
