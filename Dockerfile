@@ -1,4 +1,5 @@
 FROM python:3.14-slim
+LABEL org.opencontainers.image.source="https://github.com/EliranK-code/uptime-monitor"
 
 WORKDIR /app
 
