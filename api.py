@@ -9,7 +9,7 @@ app = FastAPI()
 
 @app.get("/health")
 def health():
-    return {"status": "ok", "version": "new"}
+    return {"status": "ok", "version": "auto"}
 
 
 @app.get("/status")

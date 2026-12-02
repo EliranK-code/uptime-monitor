@@ -3,3 +3,4 @@ results.log
 monitor.db
 __pycache__/
 .pytest_cache/
+deploy.log
