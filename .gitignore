@@ -5,3 +5,4 @@ __pycache__/
 .pytest_cache/
 deploy.log
 deploy-cron.log
+failed.id
