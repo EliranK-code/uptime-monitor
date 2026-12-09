@@ -17,7 +17,7 @@ services:
     volumes:
       - uptime-data:/data
     restart: unless-stopped
-    
+
   nginx:
     image: nginx:1.27-alpine
     ports:
@@ -27,5 +27,16 @@ services:
     depends_on:
       - api
     restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    restart: unless-stopped
+
 volumes:
   uptime-data:
+  prometheus-data:
